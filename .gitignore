@@ -1,0 +1,109 @@
+# -------------------------
+# Java / Spring Boot
+# -------------------------
+
+# Maven build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (just in case)
+build/
+.gradle/
+
+# Logs
+*.log
+*.out
+*.err
+
+# Spring Boot dev tools
+.spring-devtools.properties
+
+# -------------------------
+# IDE-specific files
+# -------------------------
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# -------------------------
+# OS / Misc
+# -------------------------
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Temporary / Backup files
+*.swp
+*.swo
+*.bak
+*.tmp
+~$*
+
+# -------------------------
+# Test and coverage output
+# -------------------------
+
+# JUnit / Mockito / Spring Test reports
+test-output/
+surefire-reports/
+failsafe-reports/
+
+# Code coverage tools
+*.lcov
+coverage/
+.jacoco/
+jacoco.exec
+
+# -------------------------
+# Environment and secrets
+# -------------------------
+
+# Application config
+application-*.yml
+application-*.yaml
+application-*.properties
+
+# Local environment / credentials
+.env
+*.secret
+*.key
+*.pem
+
+# -------------------------
+# Packaging artifacts
+# -------------------------
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# -------------------------
+# OS-specific metadata
+# -------------------------
+*.class

@@ -1,0 +1,7 @@
+logging:
+  level:
+    root: WARN
+    org.springframework.boot.web.embedded.tomcat: INFO
+    org.springframework.boot.web.servlet.context: INFO
+  pattern:
+    console: "%msg%n"
